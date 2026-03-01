@@ -4,15 +4,15 @@ class SolarPanel:
         self.efficiency = efficiency
     
     def calculate_output(self, sunlight_hours):
-        """Calculate daily energy output in kWh"""
+        # daily 
         return (self.wattage * sunlight_hours * self.efficiency) / 1000
     
     def calculate_monthly_output(self, sunlight_hours_per_day):
-        """Calculate monthly energy output in kWh"""
+        # monthly 
         return self.calculate_output(sunlight_hours_per_day) * 30
     
     def calculate_annual_output(self, sunlight_hours_per_day):
-        """Calculate annual energy output in kWh"""
+        # Calculate annual energy output 
         return self.calculate_output(sunlight_hours_per_day) * 365
 
 
