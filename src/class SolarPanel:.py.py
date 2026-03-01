@@ -16,7 +16,7 @@ class SolarPanel:
         return self.calculate_output(sunlight_hours_per_day) * 365
 
 
-# Example usage
+# E.g.
 panel = SolarPanel(wattage=300, efficiency=0.18)
 daily_output = panel.calculate_output(5)  # 5 hours of sunlight
 print(f"Daily output: {daily_output} kWh") 
